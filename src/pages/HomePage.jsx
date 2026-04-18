@@ -1,14 +1,12 @@
 import React, { useState } from 'react'
 import { useStore } from '../store/useStore'
-import heroBanner from '../../Pink Green Bold Aesthetic Girlboss Promo Instagram Post.png'
-import laundryCategoryImage from '../../image.png'
 
 const CATEGORIES = [
   {
     id: 'laundry',
     label: 'Laundry',
     icon: '',
-    img: laundryCategoryImage,
+    img: '/laundry-category.png',
     available: true,
   },
   {
@@ -71,7 +69,7 @@ export default function HomePage({ onGoLaundry, onGoBookings, onGoProfile }) {
       <div style={S.scroll}>
         {/* ── HERO BANNER ── */}
         <div style={S.hero}>
-          <img src={heroBanner} alt="Hero banner" style={S.heroImg} />
+          <img src="/hero-banner.png" alt="Hero banner" style={S.heroImg} />
         </div>
 
         <div style={S.contentPad}>
