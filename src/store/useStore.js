@@ -28,7 +28,7 @@ const today = () => new Date().toDateString()
 export const useStore = create(
   persist(
     (set, get) => ({
-      user: null,
+      user: { id: 'guest@plaksha.edu.in', name: 'Guest', email: 'guest@plaksha.edu.in' },,
       // bookings: { [machineId_hour_date]: { userId, userName, bookedAt } }
       bookings: {},
       // waitlist: { [machineId_hour_date]: [{ userId, userName }] }
